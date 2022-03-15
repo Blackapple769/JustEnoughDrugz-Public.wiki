@@ -1,5 +1,3 @@
-# weed
-
 ## Where to start
 
 Zombies have a chance to drop weed seeds.
