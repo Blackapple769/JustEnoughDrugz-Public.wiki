@@ -1,6 +1,6 @@
-**# Welcome to the Just Enough Drugz wiki!**
+# weed
 
-**## Where to start**
+## Where to start
 
 Zombies have a chance to drop weed seeds.
 
