@@ -7,11 +7,11 @@ You can grow weed in fertile ground.
 Once you have five weed buds you can either 
 put them in a baggie like this 
 
-![baggie of weed](https://media.forgecdn.net/attachments/440/724/screenshot-2022-03-15-151311.png)
+![baggie of weed](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/Screenshot%202022-03-15%20151311.png?raw=true)
 
 or you can place 5 buds with paper or a pipe like this instead of using a baggie.
 
-![weed pipe](https://media.forgecdn.net/attachments/440/726/screenshot-2022-03-15-151440.png)
+![weed pipe](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/Screenshot%202022-03-15%20151440.png?raw=true)
 
-![blunt](https://media.forgecdn.net/attachments/440/727/screenshot-2022-03-15-151505.png)
+![blunt](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/Screenshot%202022-03-15%20151505.png?raw=true)
 
