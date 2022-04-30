@@ -7,6 +7,7 @@ This mod hos many drugs right now and they include(I will be adding a lot more)
 * Cocaine 
 * Crack
 * Heroin 
+* shrooms
 * DMT(Dimethyltryptamine)
 * Lean
 * Percs
