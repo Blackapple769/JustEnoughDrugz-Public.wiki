@@ -15,10 +15,10 @@ Green meth and Orange meth have the same effects just different recipes.
 
 Clear meth is the middle ground of meth types not to hard to make and not very potent
 
-![](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/Screenshot%202022-03-15%20162018.png?raw=true)
+![](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/jedzScreenshots/clearMethRecipe.png?raw=true)
 
 ## Blue meth
 
 Blue meth is the most potent and hardest to make meth
 
-![](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/Screenshot%202022-03-15%20155302.png?raw=true)
+![](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/jedzScreenshots/blueMethRecipe.png?raw=true)
