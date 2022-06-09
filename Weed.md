@@ -15,3 +15,13 @@ or you can place 5 buds with paper or a pipe like this or in place of the buds u
 
 ![blunt](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/jedzScreenshots/bluntRecipe.png?raw=true)
 
+## Bongs
+
+Bongs have multiple colors but all act the same way.
+
+To craft you must have a water bottle and stained glass depending on the color you want.
+
+![](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/jedzScreenshots/pinkBongRecipe.png)
+
+and to use the bong all you need is a weed bud in your inventory.
+Right click and boom, you're getting high.
