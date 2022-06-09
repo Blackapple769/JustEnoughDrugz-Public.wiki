@@ -8,8 +8,8 @@ Types of meth
 
 Green meth and Orange meth have the same effects just different recipes.
  
-![](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/Screenshot%202022-03-15%20161631.png?raw=true)
-![](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/Screenshot%202022-03-15%20161320.png?raw=true)
+![](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/jedzScreenshots/orangeMethRecipe.png?raw=true)
+![](https://github.com/Blackapple769/JustEnoughDrugz-Public/blob/main/jedzScreenshots/greenMethRecipe.png?raw=true)
 
 ## Clear meth
 
